@@ -1,0 +1,66 @@
+# Build Folders
+bin/
+obj/
+Debug/
+Release/
+
+# Visual Studio temporary files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code settings
+.vs/
+
+# Rider IDE settings
+.idea/
+
+# NuGet Packages
+*.nupkg
+packages/
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Backup & auto-generated files
+*.bak
+*.log
+*.tmp
+
+# Rider / VS caches
+*.cache
+*.ide/
+
+# Publish output
+publish/
+
+# JetBrains Rider
+.idea/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userprefs
+
+# SQL Server files
+*.mdf
+*.ldf
+*.ndf
+
+# Others
+*.vspscc
+*.vssscc
